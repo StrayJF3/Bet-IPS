@@ -4,7 +4,7 @@ import { request } from '../services/apiClient';
 
 const healthSchema = z.object({ status: z.literal('ok'), model_version: z.string().max(40) });
 
-/** Barra superior: marca UIDE a la izquierda, navegación y estado de la API. */
+/** Barra superior: marca UIDE a la izquierda, navegación y estado a la derecha. */
 export function Header() {
   const health = useAsync((signal) => request('/api/health', healthSchema, { signal, timeoutMs: 5000 }));
   const online = health.status === 'success';
@@ -13,8 +13,8 @@ export function Header() {
 
   return (
     <header className="sticky top-0 z-40 border-b border-white/10 bg-ink-950/75 backdrop-blur-md">
-      <nav className="mx-auto flex h-20 max-w-6xl items-center gap-6 px-4 sm:px-6 lg:h-24 lg:px-8">
-        {/* Marca UIDE pegada a la izquierda */}
+      <nav className="mx-auto flex h-20 max-w-6xl items-center justify-between gap-6 px-4 sm:px-6 lg:h-24 lg:px-8">
+        {/* Marca UIDE a la izquierda */}
         <a
           href="#inicio"
           className="flex shrink-0 items-center gap-3 text-xl font-bold tracking-tight text-white sm:text-2xl"
@@ -23,7 +23,7 @@ export function Header() {
           <span className="border-l border-white/20 pl-3">Bet-IPS</span>
         </a>
 
-        {/* Navegación y estado, fluyendo desde la izquierda */}
+        {/* Navegación y estado a la derecha */}
         <div className="flex items-center gap-5 text-base font-medium text-slate-300 sm:gap-8 lg:text-lg">
           <a href="#pronostico" className="hidden transition hover:text-white sm:inline">
             Pronóstico
