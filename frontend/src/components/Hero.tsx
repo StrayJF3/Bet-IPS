@@ -12,9 +12,9 @@ export function Hero() {
           <span className="h-1.5 w-1.5 rounded-full bg-teamA" /> Mundial 2026 · 48 selecciones
         </p>
         <h1 className="mt-6 animate-rise text-4xl font-extrabold leading-[1.05] tracking-tight text-white [animation-delay:.08s] sm:text-6xl">
-          El partido, visto por el{' '}
+          Pronósticos{' '}
           <span className="bg-gradient-to-r from-teamA to-slate-200 bg-clip-text text-transparent">
-            aprendizaje automático
+            Bet-IPS
           </span>
         </h1>
         <div className="mt-10 flex animate-rise flex-col items-center justify-center gap-3 [animation-delay:.24s] sm:flex-row">
@@ -31,7 +31,6 @@ export function Hero() {
             Cómo funciona
           </a>
         </div>
-        <p className="mt-14 text-xs text-slate-500">Pasa el cursor sobre los balones o tócalos para patearlos.</p>
       </div>
     </section>
   );
