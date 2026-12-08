@@ -108,6 +108,33 @@ Tras comparar los seis algoritmos sobre los playoffs del Mundial 2026, el equipo
 
 ---
 
+## Identidad de marca (UIDE)
+
+La aplicación web (`frontend/`) aplica los **lineamientos de marca de la UIDE** (Universidad Internacional del Ecuador · *Powered by Arizona State University*).
+
+**Colores oficiales** (de los lineamientos de marca):
+
+| Color | HEX | Uso en la web |
+|-------|-----|---------------|
+| Magenta UIDE | `#910048` | Color principal (acentos, equipo A, favicon) |
+| Azul UIDE | `#002d72` | Fondo institucional (tema oscuro) |
+| Amarillo UIDE | `#EAAA00` | Color de acento (equipo B) |
+
+**Dónde se aplica:**
+- **Tema institucional UIDE fijo**, definido en `frontend/src/styles/global.css` (variables de color) y aplicado en `frontend/src/main.tsx`. Es el único tema de la aplicación.
+- **Logos oficiales** en `frontend/public/brand/`:
+  - `uide-logo-oscuro.png` — logo UIDE completo (usado en el encabezado y el pie de página).
+  - `uide-logo-magenta.png` — logo UIDE sobre fondo magenta (versión alterna).
+  - `powered-by-asu.png` — sello "Powered by Arizona State University".
+- **Favicon** (`frontend/public/favicon.svg`) con el isotipo y los colores de marca.
+- **Encabezado** (`Header.tsx`): logo UIDE junto al nombre del proyecto.
+- **Pie de página** (`Footer.tsx`): logo institucional UIDE.
+- **`index.html`**: `theme-color` en magenta UIDE y título con la marca.
+
+> Los logos se tomaron del archivo oficial `LINEAMIENTOS_MARCA_UIDE_24_EXTERNOS`. No deben alterarse sus proporciones ni colores.
+
+---
+
 ## Cómo ejecutar
 
 1. Abrir `Prediccion_WC2026.ipynb` en **Google Colab**.

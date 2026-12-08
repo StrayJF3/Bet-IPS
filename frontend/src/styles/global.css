@@ -3,7 +3,21 @@
 @tailwind utilities;
 
 /* Temas de color (canales RGB). Se eligen con el selector del header: src/config/themes.ts */
+
+/* Tema institucional UIDE (por defecto). Colores oficiales de marca:
+   magenta #910048, azul #002d72 y amarillo #EAAA00. El fondo oscuro se
+   deriva del azul institucional. */
 :root,
+[data-theme='uide'] {
+  --ink-950: 0 14 36; /* azul UIDE muy oscuro */
+  --ink-900: 0 22 58;
+  --ink-800: 0 33 80; /* azul UIDE #002d72 */
+  --ink-700: 20 55 110;
+  --team-a: 145 0 72; /* magenta UIDE #910048 */
+  --team-b: 234 170 0; /* amarillo UIDE #EAAA00 */
+  --draw: 120 130 150; /* gris */
+}
+
 [data-theme='clasico'] {
   --ink-950: 5 7 15;
   --ink-900: 10 15 30;
